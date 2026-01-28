@@ -1,9 +1,10 @@
+
 import React, { useState, useCallback, useRef, useEffect } from 'react';
-import { ubuntuQuestions } from './data/ubuntuQuestions';
+import { ubuntuQuestions } from './data/questions';
 import { bookQuestions } from './data/bookQuestions';
 import { GameState, Question, Difficulty, QuizCategory } from './types';
 import CategorySelectionScreen from './components/CategorySelectionScreen';
-import DifficultyScreen from './components/DifficultyScreen';
+import DifficultyScreen from './components/StartScreen';
 import QuestionCard from './components/QuestionCard';
 import ResultScreen from './components/ResultScreen';
 import { Volume2, VolumeX } from 'lucide-react';
